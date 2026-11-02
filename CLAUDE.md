@@ -35,4 +35,4 @@ Single-context: one `GLOSSARY.md` + `docs/adr/` at repo root. See `docs/agents/d
 1. Claude implements the ticket.
 2. User reviews with `reviewy`, which writes PR-style comments to a `.md` file in `.reviewy/` at the repo root.
 3. Claude addresses each comment: make the change, or discuss it in chat.
-4. Once approved, commit directly to `main`. No branches.
+4. Never commit before the user approves the reviewy review; this overrides any skill that commits on completion. Once approved, commit directly to `main`. No branches.

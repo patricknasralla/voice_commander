@@ -1,0 +1,21 @@
+sherpa-onnx
+PipeWire
+ashpd
+GlobalShortcuts
+JSON Lines
+Claude Code
+tokio
+uinput
+Parakeet
+TDT
+clippy
+TextTyper
+serde
+toml
+CUDA
+cuDNN
+ONNX Runtime
+KDE Plasma
+nextest
+config.toml
+anyhow

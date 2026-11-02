@@ -1,0 +1,20 @@
+Can you refactor the session module so the key listener is behind a trait?
+Run cargo clippy and fix every warning in the typer module.
+The sherpa-onnx offline recognizer returns an empty string for silence.
+Add a PipeWire capture adapter that records sixteen kilohertz mono audio.
+Check whether the ashpd crate exposes the GlobalShortcuts deactivated signal.
+Write the corpus entry as JSON Lines with a UTC timestamp and duration in milliseconds.
+Open a pull request on GitHub and ask Claude Code to review the diff.
+Use tokio with the multi-threaded runtime and spawn a blocking task for decoding.
+The uinput virtual keyboard needs a short delay before the compositor sees it.
+Parakeet TDT is faster than Whisper turbo on the RTX 5090.
+Move the vocabulary loader into its own file and walk up to the git root.
+Rename the struct to TextTyper and derive Debug and Clone.
+Let me think about this, actually, maybe we should just use serde with toml for the config.
+Install the CUDA thirteen runtime and cuDNN nine so ONNX Runtime can use the GPU.
+Why does KDE Plasma show the shortcut in System Settings but not trigger it?
+Push the branch, then run the integration tests with nextest.
+Set the hotwords score to two point five and enable modified beam search.
+I want the push-to-talk key to be F13 by default, configurable in config.toml.
+Grep the repo for unwrap calls in the adapters and replace them with anyhow context.
+Okay, that looks good, commit it to main with a short message and we're done for today.
